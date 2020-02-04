@@ -15,6 +15,8 @@ Het is gelukt om de code in mijn html te krijgen. Dit is wel via innerhtml geluk
 
 # Dinsdag 4 feb
 - Geleerd over template literals
+- Probleem met cors
+- Data ingeladen via clone
 
 Ik heb geleerd over template literals. Joost kwam met het idee en gaf mij dit linkje waar ik veel aan heb: https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Template_literals Het gaat om dit tekentje, wat eigenlijk een placeholder is voor een variable.  
 ```js
@@ -28,3 +30,8 @@ En die code heb ik omgezet naar deze code die wel werkt!
 ```js
 fetch (`${cors}${url}${key}/${lat},${long}${units}`)
 ```
+
+Ik kreeg steeds het probleem dat ik over mijn limit heen ging qua data opvragen. Ik heb nu de live server uitgezet en de html pagina geopend via mijn finder. Nu werkt alles tot nu wel goed. Ook heb ik een npm geïnstalleerd. Daar had Robin Stut mij mee geholpen. https://www.npmjs.com/package/http-server hier heb je de documentatie. Ik weet niet zeker of niet nu goed heeft geholpen of niet. 
+
+Ik heb van stack overflow data ingeladen met clone. https://stackoverflow.com/questions/5886144/create-divs-from-array-elements Ik gebruik nu clone en appendChild. En morgen moet ik nog even de documentatie lezen over hoe dat werkt. Maar het werkt!
+ 
