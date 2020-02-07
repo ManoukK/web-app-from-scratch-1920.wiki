@@ -1,0 +1,2 @@
+- Verschillende timesets voor de timestamp converter https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Date
+- create DOM function van Ramon: https://github.com/Ramon96/web-app-from-scratch-1920
