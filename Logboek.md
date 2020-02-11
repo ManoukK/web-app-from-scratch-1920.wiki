@@ -109,4 +109,6 @@ ik weet nog niet helemaal hoe ik het precies ga stijlen maar dat komt vanzelf we
 
 # maandag 10 feb
 - P elementen in sections
+- Routie geïnstalleerd 
+- Actor en interaction diagrammen gemaakt
  
