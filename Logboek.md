@@ -105,10 +105,13 @@ Ik heb nu ook styling toegepast en ik wil ook de teletext look gaan. Dit zijn de
   --purple: #ff00ff;
 }
 ```
-ik weet nog niet helemaal hoe ik het precies ga stijlen maar dat komt vanzelf wel. Het is in ieder geval geen hoofddoel dus daar ga ik dan ook niet veel tijd aan spenderen
+ik weet nog niet helemaal hoe ik het precies ga stijlen maar dat komt vanzelf wel. Het is in ieder geval geen hoofddoel dus daar ga ik dan ook niet veel tijd aan spenderen. Ik heb ook flexbox toegepast zodat het dynamisch is. 
 
-# maandag 10 feb
+# Maandag 10 feb
 - P elementen in sections
 - Routie geïnstalleerd 
 - Actor en interaction diagrammen gemaakt
- 
+
+# Dinsdag 11 feb
+- Timestamp string aangepast
+- 
