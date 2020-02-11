@@ -114,4 +114,5 @@ ik weet nog niet helemaal hoe ik het precies ga stijlen maar dat komt vanzelf we
 
 # Dinsdag 11 feb
 - Timestamp string aangepast
-- 
+- Overflow hidden hack (dankzij Daniël)
+- Detail pagina 
