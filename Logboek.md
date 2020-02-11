@@ -34,4 +34,24 @@ fetch (`${cors}${url}${key}/${lat},${long}${units}`)
 Ik kreeg steeds het probleem dat ik over mijn limit heen ging qua data opvragen. Ik heb nu de live server uitgezet en de html pagina geopend via mijn finder. Nu werkt alles tot nu wel goed. Ook heb ik een npm geïnstalleerd. Daar had Robin Stut mij mee geholpen. https://www.npmjs.com/package/http-server hier heb je de documentatie. Ik weet niet zeker of niet nu goed heeft geholpen of niet. 
 
 Ik heb van stack overflow data ingeladen met clone. https://stackoverflow.com/questions/5886144/create-divs-from-array-elements Ik gebruik nu clone en appendChild. En morgen moet ik nog even de documentatie lezen over hoe dat werkt. Maar het werkt!
+
+# Vrijdag 7 feb
+- Timestamp converten (dankzij Ramon!)
+- Andere manier van data renderen (dankzij Ramon!) 
+- Styling toegepast
+
+Ramon had al een timestamp converter en die had ik ook nog nodig. Ik was er nog niet echt mee bezig geweest maar heb wel zijn stukje code geprobeerd en die werkte. Dus ik heb nu dit stukje code gebruikt. Je krijgt een hele lange string terug en met .toGMTString() geef je een andere vorm aan die string. Op deze website zie je welke vormen er allemaal zijn. 
+https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Date
+```js
+const timeString = new Date(timeStamp * 1000);
+const readableTime = timeString.toGMTString();
+```
+#### zonder .toGMTString()
+![Schermafbeelding 2020-02-11 om 11 33 38](https://user-images.githubusercontent.com/45541885/74229355-7f388b80-4cc2-11ea-86a6-62557c2028c9.png)
+
+#### met .toGMTString()
+![Schermafbeelding 2020-02-11 om 11 33 23](https://user-images.githubusercontent.com/45541885/74229362-82337c00-4cc2-11ea-9ece-6a210937e428.png)
+
+# maandag 10 feb
+- P elementen in sections
  
