@@ -73,7 +73,7 @@ Eerst laadde ik data in met clone en dat zag er zo uit:
         sectionList.appendChild(clone);
     });
 ```
-Ik wist nog niet zo goed hoe dat werkte en toen zag ik bij Ramon dat hij een andere manier had. Hij legde uit hoe dat werkte en ging dat ook proberen met mijn code. Nu ziet mijn code er zo uit. 
+Ik wist nog niet zo goed hoe dat werkte en toen zag ik bij Ramon dat hij een andere manier had. Hij legde uit hoe dat werkte en ging dat ook proberen met mijn code. Nu ziet mijn code er zo uit. Het is misschien iets langer maar ik snap nu wel wat er gebeurd en nu kan ik ook (denk ik) makkelijker elementen in een section stoppen. 
 
 ```js
 function setSummaryNode(results){
@@ -90,6 +90,22 @@ function createSummaryNode(content, elementTagName, parentElement){
     parentElement.append(element);
 };
 ```
+
+### Styling toegepast
+Ik heb nu ook styling toegepast en ik wil ook de teletext look gaan. Dit zijn de kleuren die ik wil/ga gebruiken:
+```css
+/* https://www.color-hex.com/color-palette/45290 */
+:root {
+  --white: #ffffff;
+  --black: #000000;
+  --red: #ff0000;
+  --yellow: #ffff00;
+  --lightBlue: #00ffff;
+  --darkBlue: #0000ff;
+  --purple: #ff00ff;
+}
+```
+ik weet nog niet helemaal hoe ik het precies ga stijlen maar dat komt vanzelf wel. Het is in ieder geval geen hoofddoel dus daar ga ik dan ook niet veel tijd aan spenderen
 
 # maandag 10 feb
 - P elementen in sections
