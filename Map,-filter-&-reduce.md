@@ -52,9 +52,16 @@ Reduce vond ik een stuk lastiger te begrijpen. Als ik het goed begrijp kan reduc
 
 Reduce heb ik gebruikt om het gemiddelde temperatuur te berekenen van de komende drie uur.
 
-De accumulator is......
+De accumulator verzameld de return waardes van de callback. Het is dan ook de laatste waarde die word terug geroepen. kris had het me uitgelegd en als het goed is gebeurd het volgende: 
 
-En de currentValue is.....
+stel je hebt een array met de values 1, 3 en 4. Als je die gaat reduces doet de reduce eigenlijk dit: 
+De reduce begint op 0 (accumulator) dan doet het 0 + 1 = 1. Dan begint de reduce weer opnieuw maar nu bij 1 want die neemt ie mee in de accumulator. Nu doet het 1 + 3 = 4. Nu begint het weer opnieuw maar dan bij 4. Dan doet het 4 + 4 = 8. 8 is nu het eind getal en dat word weer, net zoals de andere getallen op geslagen in accumulator en dat kan je returnen. Dit geld wel voor mijn stukje code want normaal gesproken gebeurd deze "loop" maar 1 keer. Alleen omdat ik zeg return accumulator + currentValue gebeurd dat met de hele array. 
+
+Ik heb het even getekend om het voor mezelf duidelijker te maken. 
+
+![photo_2020-02-27_15-00-48](https://user-images.githubusercontent.com/45541885/75452137-026c0980-5972-11ea-8e22-068c45f5ead3.jpg)
+
+
 Als je die twee waardes bij elkaar optelt krijg je de totaal value uit de array die je erin hebt gestopt.
 
 ```js
