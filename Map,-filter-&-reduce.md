@@ -30,5 +30,48 @@ Meer informatie over map: https://developer.mozilla.org/nl/docs/Web/JavaScript/R
 ## Filter 
 De naam zegt het eigenlijk al. Met filter kan je dingen eruit filteren of je array zo filteren dat je data overhoud waar je mee wilt werken. 
 
-Hoe ze het uitlegde op MDN vond ik wel heel duidelijk
+Hoe ze het uitlegde op MDN vond ik wel heel duidelijk.
 > De filter() method maakt een nieuwe array aan met enkel die elementen die de test doorstaan van een functie naar keuze.
+
+### Hoe gebruik ik filter? 
+Ik wilde alleen de eerste 3 uur gebruiken uit de array van data. Dit had ik eerst opgelost met splice, wat ook werkte alleen kan het ook met filter. En dus heb ik dat gebruikt.
+
+Ik stop de lijst met data (results) in filter. De tweede waarde van filter is altijd index en zo kon ik dus de index aanspreken. Dan return ik alles die een index waarde hebben kleiner dan 3. Zo filter ik de array een stukje kleiner. 
+
+```js
+function filterArray(results){
+    const newValue =  results.filter((results, index)  => {       
+        return index < 3;
+    });
+    return newValue;
+};
+```
+
+## Reduce
+Reduce vond ik een stuk lastiger te begrijpen. Als ik het goed begrijp kan reduce van een array 1 value terug geven en zo heb ik dat ook gebruikt in mijn code. 
+
+Reduce heb ik gebruikt om het gemiddelde temperatuur te berekenen van de komende drie uur.
+
+De accumulator is......
+
+En de currentValue is.....
+Als je die twee waardes bij elkaar optelt krijg je de totaal value uit de array die je erin hebt gestopt.
+
+```js
+const totalTemperature = temperatureData.reduce(function (accumulator, currentValue){
+        return accumulator + currentValue;
+    });
+```
+
+Vervolgens wilde ik het gemiddelde berekenen van deze value omdat ik natuurlijk het gemiddelde wilde weten van de komende drie uur. Om dat nog te doen heb ik dit stukje code toegevoegd:
+
+```js
+const averageTemperature = totalTemperature / temperatureData.length;
+```
+
+Hier kan je goed zien wat er gebeurd 
+1. De ruwe data waarmee ik ga werken
+2. De drie temperaturen bij elkaar op geteld na reduce
+3. Het gemiddelde temperatuur door de totaal waarde door 3 te delen
+
+![Schermafbeelding 2020-02-27 om 14 05 04](https://user-images.githubusercontent.com/45541885/75447705-30e5e680-596a-11ea-88b3-b024d90d850c.png)
