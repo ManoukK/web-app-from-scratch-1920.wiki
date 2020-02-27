@@ -82,3 +82,5 @@ Hier kan je goed zien wat er gebeurd
 3. Het gemiddelde temperatuur door de totaal waarde door 3 te delen
 
 ![Schermafbeelding 2020-02-27 om 14 05 04](https://user-images.githubusercontent.com/45541885/75447705-30e5e680-596a-11ea-88b3-b024d90d850c.png)
+
+Je kan nog veel meer doen met reduce. Zoals het optellen hoe vaak een value in de array staat. Je kan ook items groeperen op basis van een property value en nog veel meer. Hier heb ik veel informatie gevonden over reduce en daarin staan ook stukjes code wat je ermee kan doen: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce
