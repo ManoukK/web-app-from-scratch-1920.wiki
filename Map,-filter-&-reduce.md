@@ -24,3 +24,11 @@ function dataCleaningNames(results){
     });
 };
 ```
+
+Meer informatie over map: https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Array/map
+
+## Filter 
+De naam zegt het eigenlijk al. Met filter kan je dingen eruit filteren of je array zo filteren dat je data overhoud waar je mee wilt werken. 
+
+Hoe ze het uitlegde op MDN vond ik wel heel duidelijk
+> De filter() method maakt een nieuwe array aan met enkel die elementen die de test doorstaan van een functie naar keuze.
